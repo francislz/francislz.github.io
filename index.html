@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Franciscone Almeida · Senior Full Stack Engineer</title>
+<meta name="description" content="Senior Full Stack Engineer (Node.js, React, TypeScript, AWS). Trust & Safety, event-driven systems and AI-powered products. Remote, Brazil.">
+<style>
+  :root{
+    --bg:#0e1116; --panel:#151a21; --line:#232a34; --text:#e7ebf0; --muted:#9aa5b4;
+    --accent:#5eead4; --accent2:#a78bfa; --max:980px;
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#fbfbf9; --panel:#ffffff; --line:#e6e4de; --text:#1b1f24; --muted:#5c6570; --accent:#0f766e; --accent2:#6d28d9; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+  nav .name{font-weight:650;color:var(--text)}
+  nav .links a{color:var(--muted);margin-left:20px;font-size:14px}
+  nav .links a:hover{color:var(--text);text-decoration:none}
+  header{padding:88px 0 56px}
+  .eyebrow{font:500 13px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
+  h1{font-size:clamp(34px,5.4vw,56px);line-height:1.08;margin:14px 0 18px;letter-spacing:-.02em}
+  h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{font-size:19px;color:var(--muted);max-width:720px;margin:0}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);color:var(--text);font-weight:550;font-size:15px;background:var(--panel)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#04201d}
+  .btn:hover{text-decoration:none;border-color:var(--accent)}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:26px;margin:0 0 8px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 28px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .stat b{display:block;font-size:30px;letter-spacing:-.02em}
+  .stat span{color:var(--muted);font-size:14px;line-height:1.4;display:block;margin-top:4px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px}
+  .project-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+  .tag{display:inline-block;font:500 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;padding:6px 8px;border-radius:6px;border:1px solid var(--line);color:var(--muted);margin:0 6px 6px 0}
+  .mini{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+  .mini div{border-left:2px solid var(--accent);padding-left:12px}
+  .mini b{font-size:22px;display:block}
+  .mini span{color:var(--muted);font-size:13px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  h3{font-size:18px;margin:0 0 10px}
+  ul.clean{margin:0;padding-left:18px} ul.clean li{margin:6px 0}
+  .job{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+  .job:last-child{border-bottom:0}
+  .job .when{color:var(--muted);font-size:14px}
+  .job h3{margin-bottom:2px}
+  .job .org{color:var(--muted);margin-bottom:10px;font-size:15px}
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:s}
+  .flow div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;position:relative}
+  .flow div::before{counter-increment:s;content:counter(s);font:600 12px/1 ui-monospace,monospace;color:var(--accent);display:block;margin-bottom:8px}
+  .flow b{display:block;margin-bottom:4px}
+  .flow span{color:var(--muted);font-size:14px}
+  .skills{display:grid;grid-template-columns:160px 1fr;gap:10px 20px}
+  .skills dt{color:var(--muted);font-size:14px;padding-top:2px}
+  .skills dd{margin:0}
+  footer{padding:48px 0 64px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  @media (max-width:760px){
+    .stats,.mini,.flow{grid-template-columns:1fr 1fr}
+    .cols,.job,.skills{grid-template-columns:1fr}
+    .job{gap:4px} nav .links a:not(.keep){display:none}
+  }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="name" href="#top">Franciscone Almeida</a>
+  <div class="links"><a href="#work">Work</a><a href="#rifeirinho">Rifeirinho</a><a href="#ai">AI workflow</a><a href="#experience">Experience</a><a class="keep" href="#contact">Contact</a></div>
+</div></nav>
+
+<main id="top" class="wrap">
+  <header>
+    <div class="eyebrow">Senior Full Stack Engineer · Remote, Brazil</div>
+    <h1>I build reliable products <span>with AI at the core</span> and in the workflow.</h1>
+    <p class="lede">7+ years shipping web apps, event-driven backends and cloud systems with Node.js, React, TypeScript and AWS. For the last two years I've built Trust &amp; Safety systems for eight consumer dating and live-streaming apps, and I run my own AI-powered product in production.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://www.linkedin.com/in/francisconeluiz/">LinkedIn</a>
+      <a class="btn" href="https://github.com/francislz">GitHub</a>
+      <a class="btn" href="mailto:francisconeluiz@gmail.com">francisconeluiz@gmail.com</a>
+    </div>
+  </header>
+
+  <section id="work">
+    <h2>Impact at a glance</h2>
+    <p class="sub">Selected results from consumer-scale Trust &amp; Safety work (client name withheld under NDA).</p>
+    <div class="stats">
+      <div class="stat"><b>−40%</b><span>spam on a dating app for ~6 months after homoglyph and Unicode-bypass detection</span></div>
+      <div class="stat"><b>650K → 570K</b><span>daily live-stream screenshots sent to moderation after pHash deduplication</span></div>
+      <div class="stat"><b>158</b><span>on-call incidents resolved across RabbitMQ, Kafka and AWS event pipelines</span></div>
+      <div class="stat"><b>8 apps</b><span>consumer dating and live-streaming apps served by the moderation platform</span></div>
+    </div>
+  </section>
+
+  <section id="rifeirinho">
+    <h2>Featured product</h2>
+    <p class="sub">Built and run end to end, from architecture to App Store release.</p>
+    <div class="card">
+      <div class="project-head">
+        <div>
+          <h3 style="font-size:24px">Rifeirinho</h3>
+          <p style="margin:0;color:var(--muted);max-width:620px">A mobile app for route-based resellers in Brazil: sales with signed PDF receipts, consigned stock, customer settlements, supplier purchases and profit per route.</p>
+        </div>
+        <div class="cta" style="margin:0">
+          <a class="btn" href="https://apps.apple.com/br/app/rifeirinho/id6807830673">App Store</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=br.com.rifeirinho">Google Play</a>
+          <a class="btn" href="https://rifeirinho.com.br/">Website</a>
+        </div>
+      </div>
+      <div class="mini">
+        <div><b>2,500+</b><span>customers managed</span></div>
+        <div><b>2,000+</b><span>sales recorded</span></div>
+        <div><b>1,400+</b><span>products in catalog</span></div>
+        <div><b>~33</b><span>active resellers</span></div>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>AI in the product</h3>
+          <ul class="clean">
+            <li><b>Invoice understanding:</b> resellers photograph supplier invoices; an LLM extracts the items and imports them automatically.</li>
+            <li><b>Semantic product matching:</b> embedding-based search on top of trigram matching, measured against a recall@1 / recall@5 evaluation set built from real confirmed imports.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Engineering</h3>
+          <ul class="clean">
+            <li>Node.js backend, React Native app (iOS and Android) and a web admin tool.</li>
+            <li>PostgreSQL, WhatsApp notifications, Face ID / Touch ID protection.</li>
+            <li>Every search change is benchmarked before it ships, so quality is measured, not guessed.</li>
+          </ul>
+        </div>
+      </div>
+      <div style="margin-top:18px">
+        <span class="tag">Node.js</span><span class="tag">React Native</span><span class="tag">PostgreSQL</span><span class="tag">LLMs</span><span class="tag">Embeddings</span><span class="tag">Claude Code</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="ai">
+    <h2>How I ship with AI</h2>
+    <p class="sub">An agent-driven workflow I use daily and presented to my client team in a share-and-learn session with a live demo.</p>
+    <div class="flow">
+      <div><b>Ticket</b><span>Work is written as Jira tickets with clear acceptance criteria.</span></div>
+      <div><b>Agents</b><span>Claude Code picks up tickets, guided by defined agents and architecture rules.</span></div>
+      <div><b>Pull request</b><span>Agents implement the change and open a pull request.</span></div>
+      <div><b>Human review</b><span>I review architecture and code, and refine the rules for the next run.</span></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="when">Dec 2024 – Present</div>
+      <div>
+        <h3>Senior Full Stack Developer (Consultant)</h3>
+        <div class="org">Pyyne · Trust &amp; Safety team of a global social discovery company</div>
+        <ul class="clean">
+          <li>Built event-driven RabbitMQ and Kafka consumers for AI image and video classification, automated nudity rejection, CSAM escalation and face similarity.</li>
+          <li>Took over and refactored the live video moderation tool (React, Node.js), unifying streams from multiple apps into one real-time view.</li>
+          <li>Led the architecture for moderating reports from logged-out users; it passed review with no open questions and shipped ahead of schedule.</li>
+          <li>Owned anti-spam for a dating app alone after a layoff; drive an identity-verification decoupling project in Java with the client's VP of Data.</li>
+          <li>Pyyne interviewer, trainer of new interviewers, and mentor.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Apr 2021 – Nov 2024</div>
+      <div>
+        <h3>Full Stack Developer</h3>
+        <div class="org">IBM · Hortolândia, Brazil (remote)</div>
+        <ul class="clean">
+          <li>Built CPQ Hub on the MERN stack to streamline hardware sales, reducing human errors by 90% (CIO Team Award).</li>
+          <li>Created a reusable Node.js microservices library: 80% less duplicated code, 30% faster development.</li>
+          <li>Co-created a threat model that raised security awareness across the organization (Culture Catalyst Award).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Mar 2020 – Feb 2021</div>
+      <div>
+        <h3>Full Stack Developer</h3>
+        <div class="org">Squadra · Brazil (remote)</div>
+        <ul class="clean">
+          <li>Built Kafka and .NET microservices integrating a major drugstore chain's legacy systems with SAP S/4HANA, cutting legacy usage by 60%.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>TypeScript, JavaScript, Python, Java, C# (.NET), SQL</dd>
+      <dt>Frontend</dt><dd>React, React Native, Material UI</dd>
+      <dt>Backend</dt><dd>Node.js, REST APIs, microservices, event-driven architecture, RabbitMQ, Apache Kafka</dd>
+      <dt>Data</dt><dd>MongoDB, PostgreSQL, Redis, Valkey, Elasticsearch, Snowflake</dd>
+      <dt>Cloud &amp; DevOps</dt><dd>AWS, Docker, Kubernetes, Terraform, GitHub Actions, OpenTelemetry</dd>
+      <dt>AI</dt><dd>LLMs, embeddings, AI coding agents, ML-assisted moderation, fraud and spam detection</dd>
+    </dl>
+  </section>
+
+  <footer id="contact">
+    <p><b style="color:var(--text)">Let's talk.</b> Open to senior full-stack, backend and AI-focused roles, remote.<br>
+    <a href="mailto:francisconeluiz@gmail.com">francisconeluiz@gmail.com</a> · <a href="https://www.linkedin.com/in/francisconeluiz/">LinkedIn</a> · <a href="https://github.com/francislz">GitHub</a></p>
+    <p>B.Sc. Computer Science, Federal University of Lavras (UFLA) · English C1</p>
+  </footer>
+</main>
+</body>
+</html>
